@@ -1,0 +1,217 @@
+/* --- GLOBAL VARIABLES --- */
+:root {
+    --primary-red: #7a0d0d;
+    --dark-red: #5a0000;
+    --black: #000000;
+    --cream: #f2e8d8;
+}
+
+/* --- BODY & TYPOGRAPHY --- */
+body {
+    background-color: var(--black);
+    color: var(--cream);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* --- NAVBAR STYLES --- */
+.navbar {
+    background-color: rgba(90, 0, 0, 0.95) !important;
+    border-bottom: 2px solid var(--primary-red);
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+
+}
+
+.navbar-brand {
+    color: var(--cream) !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+
+}
+
+.nav-link {
+    color: var(--cream) !important;
+    margin-left: 15px;
+    transition: 0.3s;
+
+}
+
+.nav-link:hover {
+    color: #ff6b6b !important;
+    text-underline-offset: red;
+    text-underline-position: red;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    /* Image Link: https://images.unsplash.com/photo-1555680202-c86f0e12f086 
+       Description: Dark Red/Anime style Cyberpunk City Night 
+    */
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(122, 13, 13, 0.9)), url('https://images.unsplash.com/photo-1555680202-c86f0e12f086?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--cream);
+    box-shadow: 0 0 25px rgba(255, 107, 107, 0.5);
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.hero-btn {
+    width: auto !important;
+    display: inline-block;
+}
+
+/* --- SECTIONS --- */
+section {
+    padding: 80px 0;
+}
+
+.dark-bg {
+    background-color: #050000;
+}
+
+.section-title {
+    border-bottom: 3px solid var(--primary-red);
+    display: inline-block;
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+/* --- CARD STYLES --- */
+.custom-card {
+    background-color: var(--dark-red);
+    border: 1px solid var(--primary-red);
+    color: var(--cream);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+}
+
+/* --- ABOUT IMAGE --- */
+.about-img {
+    border-radius: 15px;
+    border: 3px solid var(--primary-red);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* --- SKILLS LOGOS --- */
+.skill-item {
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.skill-item:hover {
+    transform: scale(1.1);
+}
+
+.skill-logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 5px rgba(242, 232, 216, 0.3));
+}
+
+.skill-item h5 {
+    font-weight: bold;
+    color: var(--cream);
+    margin-bottom: 5px;
+}
+
+.skill-item .small {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+/* --- HOBBY CARDS --- */
+.card-with-img {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-with-img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid var(--primary-red);
+}
+
+.card-body-padded {
+    padding: 25px;
+    flex-grow: 1; /* Ensures text area fills remaining space */
+}
+
+/* --- BUTTONS --- */
+.btn-cream {
+    background-color: var(--cream);
+    color: var(--black);
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+    border: none;
+    width: 100%;
+    display: inline-block;
+}
+
+.btn-cream:hover {
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgba(242, 232, 216, 0.5);
+}
+
+/* --- FORM --- */
+.form-control {
+    background-color: #2a0505;
+    border: 1px solid var(--primary-red);
+    color: var(--cream);
+}
+
+.form-control:focus {
+    background-color: #3a0a0a;
+    color: var(--cream);
+    border-color: var(--cream);
+    box-shadow: none;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #0a0a0a;
+    padding: 30px;
+    text-align: center;
+    border-top: 2px solid var(--primary-red);
+}
